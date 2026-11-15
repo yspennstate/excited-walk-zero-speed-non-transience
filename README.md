@@ -31,7 +31,9 @@ Python 3, standard library only. Run from the repository root.
   Lemma 3.2 for three stacks on Z^2, and writes `data/decomposition_checks.json`.
 * `code/check_counting_and_trap.py` checks the two averages bounded in the proof of Zerner's lemma
   (Lemma 2.2 of the paper, Lemma 3 of Zerner 2002) on random paths, and
-  simulates the two-site trapping example of Remark 5.1; it writes `data/counting_and_trap.json`.
+  simulates the two-site trapping example of Remark 5.1; it writes `data/counting_and_trap.json`. The sampler works
+  in floating point, where 1-3*2^(-i-4) rounds to 1 from i=52 on, so the `conditional_tail_error_bound` field covers
+  truncation after 80 cookies and not rounding; at 20,000 trials the difference is immaterial.
 
 `SHA256SUMS` lists the checksums of every file in the repository.
 
