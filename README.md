@@ -1,5 +1,7 @@
 # Zero speed for excited random walks on the event of non-transience
 
+Zenodo: [doi:10.5281/zenodo.24199993](https://doi.org/10.5281/zenodo.24199993) (all versions).
+
 Yitzchak Shmalo
 
 Paper: [paper/main.pdf](paper/main.pdf) (source [paper/main.tex](paper/main.tex)).
